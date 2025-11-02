@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title></title>
+</head>
+<body>
+    <div id="block1">
+        <h1>Quiz game</h1>
+        <button id="start_but">START</button>
+        <button id="add_but">Добавить вопрос</button>
+    </div>
+
+    <div id="block2">
+        <div id="progress-container">
+            <div id="progress-bar"></div>
+        </div>
+        <p id="progress-text"></p>
+
+        <p id="quest1">question1</p>
+        <div>
+            <button class="answer"></button>
+            <button class="answer"></button>
+            <button class="answer"></button>
+            <button class="answer"></button>
+        </div>
+    </div>
+
+    <div id="block3">
+        <h1>ВЫ ПРОШЛИ КВИЗ</h1>
+        <p id="score"></p>
+        <button id="back">Вернуться к главной</button>
+    </div>
+    
+    <div id="addForm" style="display:none;">
+        <h2>Новый вопрос</h2>
+        <input type="text" id="newQuestion" placeholder="Введите вопрос"><br>
+        <input type="text" class="newAnswer" placeholder="Вариант 1"><br>
+        <input type="text" class="newAnswer" placeholder="Вариант 2"><br>
+        <input type="text" class="newAnswer" placeholder="Вариант 3"><br>
+        <input type="text" class="newAnswer" placeholder="Вариант 4"><br>
+        <input type="number" id="newCorrect" placeholder="Правильный ответ (0-3)"><br>
+        <button id="saveQuestion">Сохранить</button>
+        <button id="cancelAdd">Отмена</button>
+    </div>
+
+    <script src="pract.js" type="module"></script>
+</body>
+</html>

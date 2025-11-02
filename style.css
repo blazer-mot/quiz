@@ -1,0 +1,123 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1c1c1c, #3a3a3a);
+    color: #fff;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2 {
+    color: #00aaff;
+    margin-bottom: 20px;
+    animation: fadeIn 1s ease;
+}
+
+#block1, #block2, #block3, #addForm {
+    display: none;
+    padding: 30px;
+    animation: fadeIn 0.8s ease;
+}
+
+#block1 {
+    display: block;
+}
+
+button {
+    background: #00aaff;
+    border: none;
+    padding: 12px 20px;
+    margin: 10px;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    animation: slideUp 0.6s ease;
+}
+
+button:hover {
+    background: #0088cc;
+    transform: scale(1.05);
+}
+
+#progress-container {
+    width: 80%;
+    height: 20px;
+    background: #444;
+    margin: 20px auto;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progress-bar {
+    height: 100%;
+    width: 0%;
+    background: #00ff88;
+    transition: width 0.5s;
+}
+
+#progress-text {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #ccc;
+    animation: fadeIn 0.8s ease;
+}
+
+.answer {
+    display: block;
+    width: 60%;
+    margin: 10px auto;
+    background: #222;
+    border: 2px solid #00aaff;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 16px;
+    transition: 0.3s;
+    animation: fadeIn 0.8s ease;
+}
+
+.answer:hover {
+    background: #00aaff;
+    color: #000;
+    transform: scale(1.03);
+}
+
+.correct {
+    background: #00cc66 !important;
+    border-color: #00ff88 !important;
+    color: #fff !important;
+}
+
+.wrong {
+    background: #cc0033 !important;
+    border-color: #ff3366 !important;
+    color: #fff !important;
+}
+
+#score {
+    font-size: 22px;
+    margin-top: 20px;
+    color: #00ff88;
+    animation: fadeIn 1s ease;
+}
+
+input {
+    margin: 8px 0;
+    padding: 10px;
+    width: 60%;
+    border-radius: 6px;
+    border: 1px solid #00aaff;
+    font-size: 14px;
+    animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
